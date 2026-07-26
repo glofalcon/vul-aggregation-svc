@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: vul-aggregation-svc
+
+logging:
+  level:
+    root: INFO
+    com.glofalcon.vulaggregationsvc: INFO
